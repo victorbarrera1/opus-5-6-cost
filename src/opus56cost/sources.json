@@ -1,0 +1,5 @@
+{
+  "prices": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "batch": "https://platform.claude.com/docs/en/build-with-claude/batch-processing",
+  "ttl": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence#pick-the-cache-duration"
+}
