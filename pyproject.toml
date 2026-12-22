@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opus-5-6-cost"
+version = "0.1.0"
+description = "Price a Claude Opus 5.6 workload with and without prompt caching and batching."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+opus-5-6-cost = "opus56cost.cli:main"
+
+[tool.setuptools.package-data]
+opus56cost = ["sources.json"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
