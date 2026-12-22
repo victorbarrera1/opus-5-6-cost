@@ -1,0 +1,116 @@
+[
+  {
+    "id": "F03",
+    "claim": "Prices per million tokens: $4 input, $5 for 5-minute cache writes, $8 for 1-hour cache writes, $0.20 for cache reads, $20 output.",
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "quote": "| Claude Opus 5.6 | $4 / MTok | $5 / MTok | $8 / MTok | $0.20 / MTok<sup>2</sup> | $20 / MTok |"
+  },
+  {
+    "id": "F04",
+    "claim": "Batch prices are $2 input and $10 output per million tokens.",
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "quote": "| Claude Opus 5.6 | $2 / MTok | $10 / MTok |"
+  },
+  {
+    "id": "F05",
+    "claim": "The Message Batches API charges 50% of standard prices.",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing",
+    "quote": "All usage is charged at 50 percent of the standard API prices."
+  },
+  {
+    "id": "F12",
+    "claim": "Thinking counts toward `max_tokens` even when its text is not returned.",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/effort#recommended-effort-levels",
+    "quote": "Thinking counts toward `max_tokens`"
+  },
+  {
+    "id": "F46",
+    "claim": "If commands outlast the 5-minute cache, the 1-hour cache cut cost by about 20–25% in Anthropic's testing.",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6#cache-for-long-commands",
+    "quote": "the 1-hour cache cut the cost of tasks with long commands by about 20–25 percent"
+  },
+  {
+    "id": "F60",
+    "claim": "The minimum cacheable prompt is 512 tokens.",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+    "quote": "Claude Opus 5.6, Claude Opus 5.5, Claude Opus 5<br />"
+  },
+  {
+    "id": "F62",
+    "claim": "5-minute cache writes cost 1.25x base input, 1-hour writes cost 2x.",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+    "quote": "Cache write tokens with a 1-hour TTL are 2 times the base input tokens price."
+  },
+  {
+    "id": "F63",
+    "claim": "Cache reads cost 0.05x base input.",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+    "quote": "Cache hits and refreshes on Claude Opus 5.6, Claude Opus 5.5, Claude Sonnet 5.6, and Claude Sonnet 5.5 are priced at 0.05x the base input price."
+  },
+  {
+    "id": "F68",
+    "claim": "With tools, the API adds a 285-token tool-use system prompt.",
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "quote": "| Claude Opus 5.6 | 285 tokens |  |"
+  },
+  {
+    "id": "F92",
+    "claim": "The 5-minute cache pays off after one read and the 1-hour cache after two; cache multipliers stack with the Batch discount and data residency.",
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing#prompt-caching",
+    "quote": "The 5-minute cache saves money after one read, and the 1-hour cache after two. Cache multipliers stack with other pricing modifiers, including the Batch API discount and data residency."
+  },
+  {
+    "id": "F93",
+    "claim": "A cache miss bills the whole prefix at the write price.",
+    "url": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence#pick-the-cache-duration",
+    "quote": "A miss on either duration bills the whole prefix at the write price instead of the read price."
+  },
+  {
+    "id": "F94",
+    "claim": "Use the 1-hour cache when about 1 gap in 20 or more falls between 5 minutes and an hour and few run over an hour.",
+    "url": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence#pick-the-cache-duration",
+    "quote": "| About 1 gap in 20 or more falls between 5 minutes and an hour, and few gaps run over an hour | Any | 1-hour duration |"
+  },
+  {
+    "id": "F95",
+    "claim": "Keep the 5-minute default when most pauses longer than 5 minutes also run past an hour.",
+    "url": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence#pick-the-cache-duration",
+    "quote": "| Gaps over an hour are common: about 60% or more of your pauses longer than 5 minutes also run past an hour | Any | 5-minute default |"
+  },
+  {
+    "id": "F96",
+    "claim": "Keep the 5-minute default when turns arrive seconds apart.",
+    "url": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence#pick-the-cache-duration",
+    "quote": "| Turns arrive seconds apart | Any | 5-minute default |"
+  },
+  {
+    "id": "F97",
+    "claim": "When outputs can be checked, running at `low` and re-running failures at `high` cost about 40% less at the same pass rate in Anthropic's tests.",
+    "url": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence",
+    "quote": "Run at `low` effort and re-run failures at `high`: in Anthropic’s tests, about 40% lower cost than everything at `high`, at the same pass rate"
+  },
+  {
+    "id": "F98",
+    "claim": "Compare options on cost per completed task, not per token.",
+    "url": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence",
+    "quote": "Compare on cost per completed task, not per token"
+  },
+  {
+    "id": "F99",
+    "claim": "Without caching, an agent loop resends the whole conversation each turn, so cost grows with roughly the square of the turn count.",
+    "url": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence#why-caching-comes-first",
+    "quote": "A 40-turn task sends its first turn 40 times, so task cost grows with roughly the square of turn count."
+  },
+  {
+    "id": "F100",
+    "claim": "`inference_geo: \"us\"` multiplies every token price by 1.1.",
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing#data-residency-pricing",
+    "quote": "specifying US-only inference through the `inference_geo` parameter incurs a 1.1x multiplier on all token pricing categories"
+  },
+  {
+    "id": "F101",
+    "claim": "Fast mode can't be combined with the Batch API.",
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "quote": "Fast mode is not available with the [Batch API]"
+  }
+]
